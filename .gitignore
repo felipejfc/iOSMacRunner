@@ -1,0 +1,9 @@
+# Compiled local binary
+runner
+
+# macOS metadata
+.DS_Store
+
+# C/Clang build artifacts
+*.o
+*.dSYM/
